@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MalikGPT Combined Chat</title><link rel="stylesheet" href="/static/dashboard.css"></head>
+<body>
+<div id="login" hidden><form id="loginForm"><h1>MalikGPT Combined Chat</h1><label>Dashboard password<input id="pw" type="password" autocomplete="current-password" required></label><button class="primary">Sign in</button><p id="loginErr" class="err"></p></form></div>
+<div id="app" hidden>
+  <header><div class="brand"><strong>MalikGPT Combined Chat</strong><span id="uptime"></span></div><div id="bus" role="list" aria-label="Platform sources"></div></header>
+  <nav id="tabs"><button data-tab="platforms" class="on">Platforms</button><button data-tab="overlays">Overlays</button><button data-tab="live">Live feed</button><button data-tab="api">Streaming server API</button><span class="sp"></span><button id="logout">Sign out</button></nav>
+  <main>
+    <section id="t-platforms"></section>
+    <section id="t-overlays" hidden></section>
+    <section id="t-live" hidden><div class="bar"><button id="liveClear">Clear</button><span class="muted">Real messages only appear here once a platform actually delivers them. Test messages carry a TEST tag.</span></div><div id="feed"></div></section>
+    <section id="t-api" hidden></section>
+  </main>
+</div>
+<div id="toast" role="status"></div>
+<script src="/static/dashboard.js"></script></body></html>

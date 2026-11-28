@@ -1,0 +1,4 @@
+# YouTube LIVE chat without an API key (unofficial). Only `import pytchat` is used by the adapter.
+pytchat-ng
+# TikTok LIVE (unofficial, community library)
+TikTokLive

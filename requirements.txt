@@ -1,0 +1,2 @@
+# MalikGPT Combined Chat core has NO third-party dependencies (Python 3.10+ standard library only).
+# Optional platform libraries live in requirements-optional.txt.

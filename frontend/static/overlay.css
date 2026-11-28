@@ -1,0 +1,26 @@
+html,body{margin:0;padding:0;background:transparent!important;overflow:hidden;height:100%}
+#stage{position:fixed;display:flex;overflow:hidden;box-sizing:border-box;pointer-events:none}
+.msg{display:flex;align-items:flex-start;flex:0 0 auto;max-width:100%;overflow-wrap:anywhere;animation-duration:var(--anim,250ms);animation-fill-mode:both;animation-timing-function:ease-out}
+.msg .body{min-width:0}
+.msg.above .body .nm{display:block}
+.nm{font-weight:var(--uw,800);font-size:var(--us,22px)}
+.tx{font-size:var(--ms,22px);font-weight:var(--fw,500)}
+.ico{flex:0 0 auto;display:inline-block;vertical-align:middle;background-repeat:no-repeat;background-position:center;background-size:contain;margin-top:calc((1em * var(--lh,1.25) - var(--is,26px)) / 2)}
+.ico.mono{background:var(--mono,#fff)!important;-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
+.av{width:1.5em;height:1.5em;border-radius:50%;margin-right:.4em;object-fit:cover;vertical-align:middle}
+.bd{height:1em;margin-right:.25em;vertical-align:-.12em}
+.bdt{font-size:.62em;font-weight:800;padding:0 .35em;border-radius:3px;margin-right:.3em;vertical-align:.12em;background:rgba(0,0,0,.55);color:#fff}
+.pn{font-size:.62em;opacity:.8;margin-right:.4em;font-weight:700}
+.ts{font-size:.6em;opacity:.7;margin-right:.4em}
+.em{height:1.5em;vertical-align:middle;margin:0 .05em}
+.tag{font-size:.55em;font-weight:800;padding:0 .4em;border-radius:3px;margin-right:.4em;vertical-align:.15em;background:#f5a623;color:#000;-webkit-text-stroke:0;text-shadow:none}
+.sc{border-left:3px solid #f5a623;padding-left:.5em}
+@keyframes in-slide{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+@keyframes in-slide-r{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes in-fade{from{opacity:0}to{opacity:1}}
+@keyframes in-pop{0%{opacity:0;transform:scale(.8)}70%{transform:scale(1.04)}100%{opacity:1;transform:none}}
+@keyframes in-zoom{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}
+@keyframes out-fade{to{opacity:0}}
+@keyframes out-slide{to{opacity:0;transform:translateY(-14px)}}
+.in-slide{animation-name:in-slide}.right .in-slide{animation-name:in-slide-r}.in-fade{animation-name:in-fade}.in-pop{animation-name:in-pop}.in-zoom{animation-name:in-zoom}
+.out-fade{animation-name:out-fade}.out-slide{animation-name:out-slide}
